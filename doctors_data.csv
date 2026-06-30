@@ -1,0 +1,46 @@
+name,type,specialization,hospital_or_center,city,contact,website_link,google_maps_link
+Dr. Meera Iyer,Doctor,ASD Specialist,Apollo Children Hospital,Chennai,+91 44 2829 0200,https://www.apollohospitals.com,https://www.google.com/maps/search/Apollo+Children+Hospital+Chennai
+Dr. Kavita Shah,Doctor,Clinical Psychologist,Manipal Hospital,Bangalore,+91 80 2502 4444,https://www.manipalhospitals.com,https://www.google.com/maps/search/Manipal+Hospital+Bangalore
+Dr. Suresh Patel,Doctor,Neurodevelopment Specialist,Fortis Hospital,Delhi,+91 11 4713 4444,https://www.fortishealthcare.com,https://www.google.com/maps/search/Fortis+Hospital+Delhi
+Dr. Puja Grover Kapoor,Doctor,Developmental Pediatrician,Continua Kids,Gurgaon,+91 124 427 2222,https://continuakids.com,https://www.google.com/maps/search/Continua+Kids+Gurgaon
+Dr. Himani Narula Khanna,Doctor,Developmental Pediatrician,Continua Kids,Gurgaon,+91 124 427 2222,https://continuakids.com,https://www.google.com/maps/search/Continua+Kids+Gurgaon
+Dr. Nandini Mundkur,Doctor,Developmental Pediatrician,Fortis Memorial Research Institute,Gurgaon,+91 124 716 2200,https://www.fortishealthcare.com,https://www.google.com/maps/search/Fortis+Memorial+Gurgaon
+Dr. Shailaja V,Doctor,Clinical Psychologist,NIMHANS,Bangalore,+91 80 2699 5000,https://nimhans.ac.in,https://www.google.com/maps/search/NIMHANS+Bangalore
+Dr. Arpita Bose,Doctor,Child Neurologist,AMRI Hospitals,Kolkata,+91 33 6680 0000,https://www.amrihospitals.in,https://www.google.com/maps/search/AMRI+Hospitals+Kolkata
+Dr. Rajesh Parikh,Doctor,Developmental Pediatrician,NeuroGen Brain Institute,Mumbai,+91 99202 00400,https://www.neurogenbsi.com,https://www.google.com/maps/search/NeuroGen+Institute+Mumbai
+Dr. Anuradha HS,Doctor,Developmental Pediatrician,Rainbow Children Hospital,Hyderabad,+91 40 2330 2222,https://www.rainbowhospitals.in,https://www.google.com/maps/search/Rainbow+Hospital+Hyderabad
+Dr. Ajay Kumar,Doctor,Developmental Pediatrician,AIIMS,New Delhi,+91 11 2658 8500,https://www.aiims.edu,https://www.google.com/maps/search/AIIMS+Delhi
+Dr. Ritu Sharma,Doctor,Child Psychologist,Medanta Hospital,Gurgaon,+91 124 414 1414,https://www.medanta.org,https://www.google.com/maps/search/Medanta+Hospital
+Dr. Swati Kulkarni,Doctor,Clinical Psychologist,Sahyadri Hospital,Pune,+91 20 6721 3000,https://www.sahyadrihospitals.com,https://www.google.com/maps/search/Sahyadri+Hospital+Pune
+Dr. Prakash Desai,Doctor,Neurologist,Sterling Hospital,Rajkot,+91 281 619 1111,https://www.sterlinghospitals.com,https://www.google.com/maps/search/Sterling+Hospital+Rajkot
+Dr. Neha Malhotra,Doctor,Child Psychologist,BLK Hospital,Delhi,+91 11 3040 3040,https://www.blkhospital.com,https://www.google.com/maps/search/BLK+Hospital+Delhi
+Dr. Sameer Patil,Doctor,Developmental Pediatrician,Jupiter Hospital,Thane,+91 22 2172 5555,https://www.jupiterhospital.com,https://www.google.com/maps/search/Jupiter+Hospital+Thane
+Dr. Kanchan Kaur,Doctor,Neurodevelopment Specialist,Max Hospital,Delhi,+91 11 2651 5050,https://www.maxhealthcare.in,https://www.google.com/maps/search/Max+Hospital+Delhi
+Dr. Sanjay Wazir,Doctor,Child Psychiatrist,Sir Ganga Ram Hospital,Delhi,+91 11 2575 0000,https://www.sgrh.com,https://www.google.com/maps/search/Sir+Ganga+Ram+Hospital
+Dr. Ramesh Konanki,Doctor,Child Psychiatrist,KIMS-Ushalakshmi Centre,Vijayawada,+91 866 245 6789,https://www.kimshospitals.com,https://www.google.com/maps/search/KIMS+Vijayawada
+Dr. Sneha Patel,Doctor,Clinical Psychologist,Zydus Hospital,Ahmedabad,+91 79 6619 0200,https://www.zydushospitals.com,https://www.google.com/maps/search/Zydus+Hospital+Ahmedabad
+Dr. Aarti Gupta,Doctor,Child Psychiatrist,Fortis Hospital,Noida,+91 120 240 0222,https://www.fortishealthcare.com,https://www.google.com/maps/search/Fortis+Hospital+Noida
+Dr. Manish Jain,Doctor,Developmental Pediatrician,Cloudnine Hospital,Bangalore,+91 80 4020 2222,https://www.cloudninecare.com,https://www.google.com/maps/search/Cloudnine+Hospital+Bangalore
+Dr. Rachna Mehta,Doctor,Clinical Psychologist,Jaslok Hospital,Mumbai,+91 22 6657 3333,https://www.jaslokhospital.net,https://www.google.com/maps/search/Jaslok+Hospital
+Dr. Sunil Karve,Doctor,Neurodevelopment Specialist,Deenanath Mangeshkar Hospital,Pune,+91 20 4015 1000,https://www.dmhospital.org,https://www.google.com/maps/search/Deenanath+Mangeshkar+Hospital
+Dr. Pooja Verma,Doctor,Child Psychologist,Narayana Health,Jaipur,+91 141 712 1111,https://www.narayanahealth.org,https://www.google.com/maps/search/Narayana+Hospital+Jaipur
+Dr. Amit Bansal,Doctor,Child Psychiatrist,Artemis Hospital,Gurgaon,+91 124 451 1111,https://www.artemishospitals.com,https://www.google.com/maps/search/Artemis+Hospital
+Dr. Shruti Rao,Doctor,Developmental Pediatrician,Kokilaben Hospital,Mumbai,+91 22 4269 6969,https://www.kokilabenhospital.com,https://www.google.com/maps/search/Kokilaben+Hospital
+Dr. Deepak Menon,Doctor,Clinical Psychologist,Aster Medcity,Kochi,+91 484 669 9999,https://www.asterhospitals.in,https://www.google.com/maps/search/Aster+Medcity
+Dr. Harsha Vardhan,Doctor,Neuro Pediatrician,Yashoda Hospital,Hyderabad,+91 40 4567 4567,https://www.yashodahospitals.com,https://www.google.com/maps/search/Yashoda+Hospital
+Dr. Nisha Kulkarni,Doctor,Child Psychologist,Hiranandani Hospital,Mumbai,+91 22 2576 3366,https://www.hiranandanihospital.org,https://www.google.com/maps/search/Hiranandani+Hospital
+Action For Autism,NGO,Autism Support & Training,National Centre for Autism,New Delhi,+91 11 4054 0991,https://www.actionforautism.org,https://www.google.com/maps/search/Action+For+Autism+Delhi
+Autism Society of India,NGO,Advocacy & Therapy Support,,Bangalore,+91 98331 79819,http://www.autismsocietyofindia.org,https://www.google.com/maps/search/Autism+Society+of+India
+India Autism Center,Support Center,Autism Therapy & Rehabilitation,India Autism Center,Kolkata,+91 90511 10656,https://www.indiaautismcenter.org,https://www.google.com/maps/search/India+Autism+Center+Kolkata
+Tamana Autism Centre,NGO,Special Education & Support,Tamana Autism Centre,New Delhi,+91 11 2614 0349,https://www.tamana.org,https://www.google.com/maps/search/Tamana+Autism+Centre
+Ummeed Child Development Center,Support Center,Child Development & Autism,Ummeed Centre,Mumbai,+91 22 6248 8100,https://ummeed.org,https://www.google.com/maps/search/Ummeed+Child+Development+Center
+Latika Roy Foundation,NGO,Inclusive Education,Latika Roy Foundation,Dehradun,+91 135 265 7200,https://latikaroy.org,https://www.google.com/maps/search/Latika+Roy+Foundation
+V-Excel Educational Trust,NGO,Special Education,V-Excel,Bangalore,+91 80 2529 4048,http://www.v-excel.org,https://www.google.com/maps/search/V-Excel+Bangalore
+Dr Shafi’s CDRC,Support Center,Autism Therapy,Dr Shafi’s CDRC,Kozhikode,+91 88910 34888,https://www.drshaficdrc.com,https://www.google.com/maps/search/Dr+Shafi+CDRC
+Prayatna Child Development Centre,Support Center,Therapy & Rehabilitation,Prayatna Centre,Kochi,+91 484 280 3075,https://prayatna.co.in,https://www.google.com/maps/search/Prayatna+Centre
+AARAMBH,NGO,Autism Support Services,AARAMBH,Hyderabad,+91 96180 76870,https://aarambhautism.org,https://www.google.com/maps/search/AARAMBH+Autism
+ASAP,NGO,Autism Awareness,Autism Society of Andhra Pradesh,Hyderabad,+91 98485 13192,https://asapautism.org,https://www.google.com/maps/search/Autism+Society+Andhra+Pradesh
+Assam Autism Foundation,NGO,Autism Support & Awareness,Assam Autism Foundation,Guwahati,+91 98640 27292,https://assamautismfoundation.org,https://www.google.com/maps/search/Assam+Autism+Foundation
+Jewel Autism Centre,Support Center,Autism Therapy,Jewel Autism Centre,Kottayam,+91 97456 42555,https://jewelautismcentre.org,https://www.google.com/maps/search/Jewel+Autism+Centre
+Supportive Learning Centre,Support Center,Autism Education & Therapy,Supportive Learning Centre,Hyderabad,+91 96185 6396,https://supportivelearning.in,https://www.google.com/maps/search/Supportive+Learning+Centre
+Parents Association for Autistic Children,NGO,Parent Support & Therapy,PAC,Secunderabad,+91 40 2710 7490,https://pacindia.org,https://www.google.com/maps/search/Parents+Association+Autistic+Children
